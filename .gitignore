@@ -1,0 +1,4 @@
+.env
+node_modules/
+to-do-backend/.env
+to-do-frontend/.env
