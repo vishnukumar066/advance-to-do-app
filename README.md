@@ -1,4 +1,4 @@
-# TaskFlow - Production-Ready Task Management Application
+# Production-Ready Task Management Application
 
 A complete, responsive, feature-rich task management application built with React 19, Vite, Redux Toolkit, TailwindCSS, and integrated with a comprehensive backend API.
 
